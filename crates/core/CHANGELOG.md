@@ -2,6 +2,45 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.15.0](https://github.com/rustic-rs/rustic_core/compare/rustic_core-v0.14.0...rustic_core-v0.15.0) - 2026-12-25
+
+### Added
+
+- make prune more resistent in combination with pre-0.14 prunes ([#664](https://github.com/rustic-rs/rustic_core/pull/664))
+
+### Fixed
+
+- keep all pack states in `repair index` and to_indexed_checked ([#708](https://github.com/rustic-rs/rustic_core/pull/708))
+- *(repair)* save corrected file sizes in repair snapshots ([#732](https://github.com/rustic-rs/rustic_core/pull/732))
+- fail a range read that is not as long as asked ([#746](https://github.com/rustic-rs/rustic_core/pull/746))
+- *(cache)* give every write of a cached file its own temporary file ([#649](https://github.com/rustic-rs/rustic_core/pull/649))
+- [**breaking**] key a blob by its type and id in backup and prune ([#730](https://github.com/rustic-rs/rustic_core/pull/730))
+- *(backend)* refuse a repository file whose content is not its id ([#715](https://github.com/rustic-rs/rustic_core/pull/715))
+- *(forget)* bucket weekly rules by the ISO year and week ([#722](https://github.com/rustic-rs/rustic_core/pull/722))
+- *(ignore)* name a listed entry's type when its metadata fails ([#691](https://github.com/rustic-rs/rustic_core/pull/691))
+- *(vfs)* preserve snapshot timestamps ([#693](https://github.com/rustic-rs/rustic_core/pull/693))
+- *(restore)* write zero blobs to a file that existed before ([#704](https://github.com/rustic-rs/rustic_core/pull/704))
+- OR the char-device go mode flags instead of ANDing them ([#701](https://github.com/rustic-rs/rustic_core/pull/701))
+- Add warm-up to copy command ([#696](https://github.com/rustic-rs/rustic_core/pull/696))
+- *(index)* read blobs from packs marked for deletion when no live pack holds them ([#673](https://github.com/rustic-rs/rustic_core/pull/673))
+- better error handling for Progress set_length ([#686](https://github.com/rustic-rs/rustic_core/pull/686))
+- *(prune)* don't rewrite index files that the indexer wrote full ([#687](https://github.com/rustic-rs/rustic_core/pull/687))
+- *(prune)* write the delete marks for unindexed packs when no index file is rewritten ([#669](https://github.com/rustic-rs/rustic_core/pull/669))
+- *(restore)* return errors from restoring file contents instead of panicking ([#603](https://github.com/rustic-rs/rustic_core/pull/603))
+- *(packer)* join the pack writer threads before finalize returns and on drop ([#672](https://github.com/rustic-rs/rustic_core/pull/672))
+- relativate additional-pack warning ([#680](https://github.com/rustic-rs/rustic_core/pull/680))
+- *(restore)* don't set permissions through a symlink that stands in for another node ([#650](https://github.com/rustic-rs/rustic_core/pull/650))
+
+### Other
+
+- [**breaking**] fix clippy lints and remove deprecated methods ([#751](https://github.com/rustic-rs/rustic_core/pull/751))
+- [**breaking**] update MSRV ([#748](https://github.com/rustic-rs/rustic_core/pull/748))
+- *(ignore)* skip the removed-entry test on Windows ([#747](https://github.com/rustic-rs/rustic_core/pull/747))
+- Add unit-test for pack mark ordering ([#709](https://github.com/rustic-rs/rustic_core/pull/709))
+- update zstd ([#707](https://github.com/rustic-rs/rustic_core/pull/707))
+- update aes256ctr_poly1305aes ([#703](https://github.com/rustic-rs/rustic_core/pull/703))
+- update opendal and jiff and others ([#695](https://github.com/rustic-rs/rustic_core/pull/695))
+
 ## [0.14.0](https://github.com/rustic-rs/rustic_core/compare/rustic_core-v0.13.0...rustic_core-v0.14.0) - 2026-11-17
 
 ### Added
